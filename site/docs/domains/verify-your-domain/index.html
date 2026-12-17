@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify your sending domain: mailgoose help</title>
+  <meta name="description" content="Add a few DNS records so your emails come from your own address and reach the inbox.">
+  <meta property="og:title" content="Verify your sending domain: mailgoose help">
+  <meta property="og:description" content="Add a few DNS records so your emails come from your own address and reach the inbox.">
+  <meta property="og:image" content="https://mailgoose.app/assets/social.jpg">
+  <meta property="og:url" content="https://mailgoose.app/docs/domains/verify-your-domain/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mailgoose.app/docs/domains/verify-your-domain/">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/docs/docs.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/wordmark.png" width="133" height="32" alt="mailgoose"></a>
+      <nav aria-label="Main">
+        <a href="/#features" class="hide-sm">Features</a>
+        <a href="/#agents" class="hide-sm">For AI agents</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/docs/" aria-current="true">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap docs-layout">
+      <article class="docs-article" data-section="domains" data-section-title="Where your email comes from">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/docs/">Help center</a></li>
+            <li><a href="/docs/domains/">Where your email comes from</a></li>
+          </ol>
+        </nav>
+        <h1>Verify your sending domain</h1>
+        <p class="docs-summary">Add a few DNS records so your emails come from your own address and reach the inbox.</p>
+        <div class="docs-body">
+<p>Verifying a domain proves to inbox providers like Gmail and Outlook that you're allowed to send email from it. It's the best thing you can do for your deliverability, and once it's done you can send from <strong>any</strong> address at that domain.</p>
+<h2 id="before-you-start">Before you start</h2>
+<p>You'll need to sign in wherever your domain's DNS is managed. That's usually the company you bought the domain from (like GoDaddy, Namecheap or Cloudflare).</p>
+<aside class="tip"><p>Tip: if you already use your main domain for everyday email, you can verify a subdomain instead, like news.yourbusiness.com. It keeps your marketing email apart from your inbox.</p></aside>
+<h2 id="add-your-domain">Add your domain</h2>
+<ol><li>Open <strong>Domains</strong> in the side menu.</li><li>Type your domain into <strong>Add a domain</strong> and press <strong>Add domain</strong>.</li><li>Open the domain. Under <strong>Records to add</strong>, you'll see each record's name, value and, for one of them, a priority.</li><li>In another tab, sign in to your DNS host and add each record exactly as shown. The copy buttons save you from typos.</li><li>Back in mailgoose, press <strong>Check DNS now</strong>, or just wait.</li></ol>
+<p>The records are:</p>
+<ul><li><strong>DKIM</strong>: three CNAME records that let inboxes check your emails really came from you.</li><li><strong>Bounce MX</strong> and <strong>Bounce SPF</strong>: an MX and a TXT record on a bounce subdomain, so bounces come back to mailgoose and your email passes SPF.</li><li><strong>DMARC</strong> (suggested, not required): a TXT record that tells inboxes what to do with mail that fails the checks. We only suggest it when your domain doesn't have one yet.</li></ul>
+<h2 id="how-long-it-takes">How long it takes</h2>
+<p>DNS changes can take a few minutes to an hour to show up. We check on our own every few minutes for three days, and mark the domain <strong>Verified</strong> as soon as everything's found. Each record shows <strong>Found</strong>, <strong>Missing</strong> or <strong>Wrong value</strong>, so you can see what's left.</p>
+<p>If three days pass and something's still missing, the domain shows <strong>Not verified</strong>. Fix the records the page points out, then press <strong>Check DNS now</strong>.</p>
+<h2 id="removing-a-domain">Removing a domain</h2>
+<p>Open the domain and use <strong>Remove this domain</strong>. Campaigns can't send from it afterwards, and adding it again means new DKIM records.</p>
+        </div>
+        <p class="docs-next">Next: <a href="/docs/domains/send-without-a-domain/">Sending without a domain of your own</a></p>
+      </article>
+      <aside class="docs-side" aria-label="More help">
+        <form class="docs-search" role="search" action="/docs/" method="get">
+          <label for="docs-q" class="visually-hidden">Search the help center</label>
+          <div class="docs-search-row">
+            <input id="docs-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try &quot;import contacts&quot; or &quot;verify domain&quot;">
+            <button class="button primary" type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-labelledby="side-title">
+          <h2 id="side-title">Where your email comes from</h2>
+          <ul>
+            <li><a href="/docs/domains/verify-your-domain/" aria-current="page">Verify your sending domain</a></li>
+            <li><a href="/docs/domains/send-without-a-domain/">Sending without a domain of your own</a></li>
+            <li><a href="/docs/domains/from-and-reply-to/">From and reply-to addresses</a></li>
+          </ul>
+          <p><a href="/docs/">All help topics</a></p>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Gremlin Technologies LLC. mailgoose is made by Gremlin Technologies. <a href="/price-comparison/">How we compare</a>.</p>
+      <ul aria-label="Policies">
+        <li><a href="/terms/">Terms of service</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/anti-spam/">Anti-spam policy</a></li>
+        <li><a href="/dpa/">Data processing agreement</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/docs/search.js" defer></script>
+</body>
+</html>

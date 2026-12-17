@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API keys: mailgoose help</title>
+  <meta name="description" content="Keys let a script or an AI agent work with your account. Pick the scope it needs.">
+  <meta property="og:title" content="API keys: mailgoose help">
+  <meta property="og:description" content="Keys let a script or an AI agent work with your account. Pick the scope it needs.">
+  <meta property="og:image" content="https://mailgoose.app/assets/social.jpg">
+  <meta property="og:url" content="https://mailgoose.app/docs/cli/api-keys/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mailgoose.app/docs/cli/api-keys/">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/docs/docs.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/wordmark.png" width="133" height="32" alt="mailgoose"></a>
+      <nav aria-label="Main">
+        <a href="/#features" class="hide-sm">Features</a>
+        <a href="/#agents" class="hide-sm">For AI agents</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/docs/" aria-current="true">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap docs-layout">
+      <article class="docs-article" data-section="cli" data-section-title="The CLI and AI agents">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/docs/">Help center</a></li>
+            <li><a href="/docs/cli/">The CLI and AI agents</a></li>
+          </ol>
+        </nav>
+        <h1>API keys</h1>
+        <p class="docs-summary">Keys let a script or an AI agent work with your account. Pick the scope it needs.</p>
+        <div class="docs-body">
+<ol><li>Open <strong>API keys</strong>.</li><li>Give the key a name, like "My agent", and choose a scope:<ul><li><strong>Draft</strong>: everything except launching campaigns, billing and managing keys. A good fit for an AI agent.</li><li><strong>Full</strong>: everything, including launching campaigns, billing and keys.</li></ul></li><li>Create it, and copy the key straight away. It's only shown once.</li></ol>
+<p>Use it by setting <code>MAILGOOSE_API_KEY</code> before running <code>mailgoose</code>.</p>
+<aside class="tip"><p>Keep keys secret, like a password. If one might have leaked, revoke it on the <strong>API keys</strong> page and make a new one.</p></aside>
+<p>You can also manage keys from the CLI with <code>mailgoose keys create</code>, <code>mailgoose keys list</code> and <code>mailgoose keys revoke</code>.</p>
+        </div>
+        <p class="docs-next">Next: <a href="/docs/cli/ai-agents/">Use mailgoose with your AI agent</a></p>
+      </article>
+      <aside class="docs-side" aria-label="More help">
+        <form class="docs-search" role="search" action="/docs/" method="get">
+          <label for="docs-q" class="visually-hidden">Search the help center</label>
+          <div class="docs-search-row">
+            <input id="docs-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try &quot;import contacts&quot; or &quot;verify domain&quot;">
+            <button class="button primary" type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-labelledby="side-title">
+          <h2 id="side-title">The CLI and AI agents</h2>
+          <ul>
+            <li><a href="/docs/cli/install-the-cli/">Install the CLI</a></li>
+            <li><a href="/docs/cli/sign-in/">Sign in from the CLI</a></li>
+            <li><a href="/docs/cli/api-keys/" aria-current="page">API keys</a></li>
+            <li><a href="/docs/cli/ai-agents/">Use mailgoose with your AI agent</a></li>
+            <li><a href="/docs/cli/cli-basics/">CLI basics: help, JSON and exit codes</a></li>
+          </ul>
+          <p><a href="/docs/">All help topics</a></p>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Gremlin Technologies LLC. mailgoose is made by Gremlin Technologies. <a href="/price-comparison/">How we compare</a>.</p>
+      <ul aria-label="Policies">
+        <li><a href="/terms/">Terms of service</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/anti-spam/">Anti-spam policy</a></li>
+        <li><a href="/dpa/">Data processing agreement</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/docs/search.js" defer></script>
+</body>
+</html>

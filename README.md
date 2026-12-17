@@ -1,7 +1,7 @@
 # mailgoose public site
 
 The public website at [mailgoose.app](https://mailgoose.app): the landing page,
-the policy pages, the alpha tester guide and, later, the knowledge base. Plain
+the policy pages, the alpha tester guide and the help center. Plain
 HTML and CSS with no build step, published by GitHub Pages. By Gremlin
 Technologies.
 
@@ -23,15 +23,42 @@ Everything under `site/` is published as-is; its folders are the site's URLs.
 | `site/assets/tokens.css` | | **Generated** from the app's design tokens (light only). Don't edit by hand. |
 | `site/assets/site.css` | | The site's own layout, built on the tokens. |
 | `site/assets/` | | Favicons, Inter (`fonts/`, with its licence), the social card, and `brand/` (downsized logos). |
-| `site/docs/` | `/docs/` | **Reserved** for the knowledge base. Not started yet. |
+| `site/docs/` | `/docs/` | The help center: one folder per article, searched in the browser. See below. |
+| `scripts/docs-index.py` | | Writes the help center's search index. Not published. |
 
-### The knowledge base (later)
+### The help center
 
-It goes under `site/docs/` and is served at `mailgoose.app/docs/`, so it shares
-the site's tokens, stylesheet and header. Start it as plain HTML pages like the
-rest of the site. If it outgrows hand-written HTML, a static generator can
-build into `site/docs/` in the Pages workflow; that's a decision for then, not
-now.
+`site/docs/` is the help center at `mailgoose.app/docs/`: friendly,
+step-by-step guides to everything the app does today, in plain HTML like the
+rest of the site, sharing its tokens, stylesheet and header.
+
+- `site/docs/index.html`: the home page, with the search box and every
+  article listed by section (so it all works without JavaScript).
+- `site/docs/<section>/index.html`: a section's list of articles.
+- `site/docs/<section>/<article>/index.html`: one article, inside
+  `<article class="docs-article" data-section-title="...">`, with its words in
+  `<div class="docs-body">`.
+- `site/docs/docs.css` and `site/docs/search.js`: the help center's styles and
+  its search.
+- `site/docs/search-index.json`: the search index. **Generated** by
+  `scripts/docs-index.py`; don't edit it by hand.
+
+Search runs in the browser: `search.js` loads the index (title, summary,
+headings and text of every article, about 75 KB) and ranks matches, title
+first, with no server and no third-party service. Without JavaScript, the
+search box still lands on the home page's full list.
+
+To add or change an article, copy a neighbouring article's folder, edit it,
+add it to its section page, the home page and the "In this section" list of
+the articles beside it, then rewrite the index and check it:
+
+```sh
+python3 scripts/docs-index.py           # rewrite site/docs/search-index.json
+python3 scripts/docs-index.py --check   # out-of-date index, broken help links, unlisted articles
+```
+
+Write in a warm, plain voice, and describe only what the app does now. Outside
+the CLI section, point to pages and buttons rather than CLI commands.
 
 ### Generated files
 

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Move from Mailchimp: mailgoose help</title>
+  <meta name="description" content="Bring your Mailchimp audiences, tags, fields and emails over, and see exactly what will come across before anything is imported.">
+  <meta property="og:title" content="Move from Mailchimp: mailgoose help">
+  <meta property="og:description" content="Bring your Mailchimp audiences, tags, fields and emails over, and see exactly what will come across before anything is imported.">
+  <meta property="og:image" content="https://mailgoose.app/assets/social.jpg">
+  <meta property="og:url" content="https://mailgoose.app/docs/contacts/import-from-mailchimp/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mailgoose.app/docs/contacts/import-from-mailchimp/">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/docs/docs.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/wordmark.png" width="133" height="32" alt="mailgoose"></a>
+      <nav aria-label="Main">
+        <a href="/#features" class="hide-sm">Features</a>
+        <a href="/#agents" class="hide-sm">For AI agents</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/docs/" aria-current="true">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap docs-layout">
+      <article class="docs-article" data-section="contacts" data-section-title="Contacts">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/docs/">Help center</a></li>
+            <li><a href="/docs/contacts/">Contacts</a></li>
+          </ol>
+        </nav>
+        <h1>Move from Mailchimp</h1>
+        <p class="docs-summary">Bring your Mailchimp audiences, tags, fields and emails over, and see exactly what will come across before anything is imported.</p>
+        <div class="docs-body">
+<p>mailgoose can read Mailchimp's own export file and bring over each audience's contacts (with their status), tags, groups, merge fields, templates and newest campaigns. You see a full preview first, and nothing is imported until you confirm. mailgoose isn't part of Mailchimp; it only reads the file Mailchimp gives you.</p>
+<h2 id="1-export-from-mailchimp">1. Export from Mailchimp</h2>
+<ol><li>In Mailchimp, open your account's settings and choose <strong>Manage my data</strong>, then <strong>Export data</strong>.</li><li>Mailchimp emails you when the export is ready. Download the ZIP file.</li></ol>
+<p>A large account can export one audience at a time instead, as a ZIP or CSV.</p>
+<h2 id="2-upload-it-to-mailgoose">2. Upload it to mailgoose</h2>
+<ol><li>Open <strong>Contacts</strong>, press <strong>Import CSV</strong>, then <strong>Import from Mailchimp</strong>. (The Dashboard links there too.)</li><li>Choose your file (ZIP or CSV, up to 25 MB) and press <strong>Upload and preview</strong>.</li></ol>
+<h2 id="3-check-the-preview">3. Check the preview</h2>
+<p>You'll see how many contacts come in as subscribed, unconfirmed, unsubscribed and bounced, which tags will be made, which contact fields your merge fields go into, which emails will be made, and whether the import needs the paid plan. Mailchimp details mailgoose doesn't keep (like member rating) are listed too.</p>
+<h2 id="4-import-it">4. Import it</h2>
+<p>Choose how many of your newest campaigns to bring as emails, check the contact fields, tick <strong>Everyone in this file has given me permission to email them</strong>, and press <strong>Import</strong>.</p>
+<ul><li>Subscribed contacts come in subscribed, with no confirmation email.</li><li>Pending ones come in unconfirmed, unsubscribed ones unsubscribed, and cleaned ones bounced.</li><li>Mailchimp merge tags in your emails, like <code>*|FNAME|*</code>, become mailgoose merge tags.</li><li>Each audience gets a draft signup form that takes no signups until you check it and save it.</li></ul>
+<h2 id="what-doesn-t-come-over">What doesn't come over</h2>
+<p>Segment rules, automations and journeys, past reports, the design and wording of your Mailchimp forms, and Mailchimp's own details like member rating and location.</p>
+<h2 id="then">Then</h2>
+<p>The import's page has a <strong>What's next</strong> list: verify your domain, check and save your new signup forms (and swap them in for Mailchimp's on your site), and send a test before your first campaign.</p>
+        </div>
+        <p class="docs-next">Next: <a href="/docs/contacts/export-contacts/">Export your contacts</a></p>
+      </article>
+      <aside class="docs-side" aria-label="More help">
+        <form class="docs-search" role="search" action="/docs/" method="get">
+          <label for="docs-q" class="visually-hidden">Search the help center</label>
+          <div class="docs-search-row">
+            <input id="docs-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try &quot;import contacts&quot; or &quot;verify domain&quot;">
+            <button class="button primary" type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-labelledby="side-title">
+          <h2 id="side-title">Contacts</h2>
+          <ul>
+            <li><a href="/docs/contacts/contacts-and-statuses/">Your contacts, and what each status means</a></li>
+            <li><a href="/docs/contacts/add-a-contact/">Add a contact by hand</a></li>
+            <li><a href="/docs/contacts/import-a-csv/">Import contacts from a CSV file or a spreadsheet</a></li>
+            <li><a href="/docs/contacts/held-imports/">Why an import is held for review</a></li>
+            <li><a href="/docs/contacts/import-from-mailchimp/" aria-current="page">Move from Mailchimp</a></li>
+            <li><a href="/docs/contacts/export-contacts/">Export your contacts</a></li>
+            <li><a href="/docs/contacts/delete-a-contact/">Delete a contact, or erase their data</a></li>
+            <li><a href="/docs/contacts/unsubscribes/">Unsubscribes, and why you can&#x27;t resubscribe someone</a></li>
+          </ul>
+          <p><a href="/docs/">All help topics</a></p>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Gremlin Technologies LLC. mailgoose is made by Gremlin Technologies. <a href="/price-comparison/">How we compare</a>.</p>
+      <ul aria-label="Policies">
+        <li><a href="/terms/">Terms of service</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/anti-spam/">Anti-spam policy</a></li>
+        <li><a href="/dpa/">Data processing agreement</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/docs/search.js" defer></script>
+</body>
+</html>

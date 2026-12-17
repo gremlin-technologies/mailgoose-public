@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact fields: mailgoose help</title>
+  <meta name="description" content="Keep your own details about each contact, like company or plan, and use them in your emails.">
+  <meta property="og:title" content="Contact fields: mailgoose help">
+  <meta property="og:description" content="Keep your own details about each contact, like company or plan, and use them in your emails.">
+  <meta property="og:image" content="https://mailgoose.app/assets/social.jpg">
+  <meta property="og:url" content="https://mailgoose.app/docs/fields-tags-segments/contact-fields/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mailgoose.app/docs/fields-tags-segments/contact-fields/">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/docs/docs.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/wordmark.png" width="133" height="32" alt="mailgoose"></a>
+      <nav aria-label="Main">
+        <a href="/#features" class="hide-sm">Features</a>
+        <a href="/#agents" class="hide-sm">For AI agents</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/docs/" aria-current="true">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap docs-layout">
+      <article class="docs-article" data-section="fields-tags-segments" data-section-title="Fields, tags and segments">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/docs/">Help center</a></li>
+            <li><a href="/docs/fields-tags-segments/">Fields, tags and segments</a></li>
+          </ol>
+        </nav>
+        <h1>Contact fields</h1>
+        <p class="docs-summary">Keep your own details about each contact, like company or plan, and use them in your emails.</p>
+        <div class="docs-body">
+<p>Beyond email and name, you can add up to 20 fields of your own, like <strong>Company</strong>, <strong>Plan</strong> or <strong>City</strong>. Each one gets a column on the Contacts table and in exports, and you can use it to personalize your emails.</p>
+<h2 id="add-a-field">Add a field</h2>
+<ol><li>Open <strong>Fields</strong> in the side menu.</li><li>Type a name into <strong>New field</strong> and press <strong>Add field</strong>.</li></ol>
+<p>mailgoose gives the field a <strong>key</strong> made from its name, like company for Company. You use the key in merge tags, like {{company}}. If you rename a field later, its key stays the same, so emails that use it keep working.</p>
+<h2 id="fill-in-fields">Fill in fields</h2>
+<ul><li>On a contact's page.</li><li>In an import: match a column to a field, or make a new field from a column. See <a href="/docs/contacts/import-a-csv/">Import contacts</a>.</li><li>From a signup form: a field can be a text box or a dropdown, or a hidden value that's set on everyone who signs up. See <a href="/docs/forms/form-builder/">Design your signup form</a>.</li></ul>
+<h2 id="delete-a-field">Delete a field</h2>
+<p>Press <strong>Delete</strong> beside it. Every contact's value for that field is deleted too, and can't be brought back. A field used by an email in a draft or scheduled campaign can't be deleted until you take its merge tag out of the email.</p>
+        </div>
+        <p class="docs-next">Next: <a href="/docs/fields-tags-segments/merge-tags/">Personalize emails with merge tags</a></p>
+      </article>
+      <aside class="docs-side" aria-label="More help">
+        <form class="docs-search" role="search" action="/docs/" method="get">
+          <label for="docs-q" class="visually-hidden">Search the help center</label>
+          <div class="docs-search-row">
+            <input id="docs-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try &quot;import contacts&quot; or &quot;verify domain&quot;">
+            <button class="button primary" type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-labelledby="side-title">
+          <h2 id="side-title">Fields, tags and segments</h2>
+          <ul>
+            <li><a href="/docs/fields-tags-segments/contact-fields/" aria-current="page">Contact fields</a></li>
+            <li><a href="/docs/fields-tags-segments/merge-tags/">Personalize emails with merge tags</a></li>
+            <li><a href="/docs/fields-tags-segments/tags/">Group contacts with tags</a></li>
+            <li><a href="/docs/fields-tags-segments/segments/">Segments: saved filters</a></li>
+          </ul>
+          <p><a href="/docs/">All help topics</a></p>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Gremlin Technologies LLC. mailgoose is made by Gremlin Technologies. <a href="/price-comparison/">How we compare</a>.</p>
+      <ul aria-label="Policies">
+        <li><a href="/terms/">Terms of service</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/anti-spam/">Anti-spam policy</a></li>
+        <li><a href="/dpa/">Data processing agreement</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/docs/search.js" defer></script>
+</body>
+</html>

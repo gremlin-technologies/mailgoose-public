@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Import contacts from a CSV file or a spreadsheet: mailgoose help</title>
+  <meta name="description" content="Bring in a list from a file or pasted from a spreadsheet, with names, tags and your own fields.">
+  <meta property="og:title" content="Import contacts from a CSV file or a spreadsheet: mailgoose help">
+  <meta property="og:description" content="Bring in a list from a file or pasted from a spreadsheet, with names, tags and your own fields.">
+  <meta property="og:image" content="https://mailgoose.app/assets/social.jpg">
+  <meta property="og:url" content="https://mailgoose.app/docs/contacts/import-a-csv/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mailgoose.app/docs/contacts/import-a-csv/">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/docs/docs.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/wordmark.png" width="133" height="32" alt="mailgoose"></a>
+      <nav aria-label="Main">
+        <a href="/#features" class="hide-sm">Features</a>
+        <a href="/#agents" class="hide-sm">For AI agents</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/docs/" aria-current="true">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap docs-layout">
+      <article class="docs-article" data-section="contacts" data-section-title="Contacts">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/docs/">Help center</a></li>
+            <li><a href="/docs/contacts/">Contacts</a></li>
+          </ol>
+        </nav>
+        <h1>Import contacts from a CSV file or a spreadsheet</h1>
+        <p class="docs-summary">Bring in a list from a file or pasted from a spreadsheet, with names, tags and your own fields.</p>
+        <div class="docs-body">
+<p>You can upload a CSV file of up to 10 MB and 100,000 rows, or paste rows straight from a spreadsheet. Addresses you already have aren't added twice; only their fields are updated.</p>
+<h2 id="import-a-list">Import a list</h2>
+<ol><li>Open <strong>Contacts</strong> and press <strong>Import CSV</strong>.</li><li>Choose <strong>Upload a CSV file</strong>, or <strong>Paste contacts</strong> and paste your rows.</li><li>Under <strong>Match the columns</strong>, check what each column becomes. mailgoose guesses from common headers (a Mailchimp audience export works as it is). For each column pick Email, First name, Last name, Status, Tags, one of your fields, a <strong>New field</strong>, or <strong>Don't import</strong>. Untick <strong>The first row is a header</strong> if your first row is already a person.</li><li>If you like, add tags under <strong>Tag everyone in this file</strong>.</li><li>Answer <strong>Where did these contacts come from?</strong> honestly. It's kept as each contact's consent record.</li><li>Tick <strong>Everyone in this file has given me permission to email them</strong> if that's true, then press <strong>Import contacts</strong>.</li></ol>
+<p>The import runs in the background, so you can leave the page. When it's done, you'll see how many were added and skipped, why each row was skipped, and a button to download the skipped rows.</p>
+<h2 id="a-few-things-to-know">A few things to know</h2>
+<ul><li><strong>Without the permission box</strong>, new contacts start as <strong>Unconfirmed</strong> and don't get campaigns until they confirm.</li><li>A <strong>Tags</strong> column can list several tag names separated by commas. New tags are made for you.</li><li>A <strong>Status</strong> column can only hold people back (for example, mark someone unsubscribed). It can't subscribe anyone who unsubscribed before.</li><li>For people already on your list, any non-blank cell in the file replaces the value they have for that field.</li><li>Imports never start an automation, even when they add a tag an automation listens for.</li></ul>
+<p>Some imports are held for a quick review first. See <a href="/docs/contacts/held-imports/">Why an import is held for review</a>.</p>
+        </div>
+        <p class="docs-next">Next: <a href="/docs/contacts/held-imports/">Why an import is held for review</a></p>
+      </article>
+      <aside class="docs-side" aria-label="More help">
+        <form class="docs-search" role="search" action="/docs/" method="get">
+          <label for="docs-q" class="visually-hidden">Search the help center</label>
+          <div class="docs-search-row">
+            <input id="docs-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Try &quot;import contacts&quot; or &quot;verify domain&quot;">
+            <button class="button primary" type="submit">Search</button>
+          </div>
+        </form>
+        <nav aria-labelledby="side-title">
+          <h2 id="side-title">Contacts</h2>
+          <ul>
+            <li><a href="/docs/contacts/contacts-and-statuses/">Your contacts, and what each status means</a></li>
+            <li><a href="/docs/contacts/add-a-contact/">Add a contact by hand</a></li>
+            <li><a href="/docs/contacts/import-a-csv/" aria-current="page">Import contacts from a CSV file or a spreadsheet</a></li>
+            <li><a href="/docs/contacts/held-imports/">Why an import is held for review</a></li>
+            <li><a href="/docs/contacts/import-from-mailchimp/">Move from Mailchimp</a></li>
+            <li><a href="/docs/contacts/export-contacts/">Export your contacts</a></li>
+            <li><a href="/docs/contacts/delete-a-contact/">Delete a contact, or erase their data</a></li>
+            <li><a href="/docs/contacts/unsubscribes/">Unsubscribes, and why you can&#x27;t resubscribe someone</a></li>
+          </ul>
+          <p><a href="/docs/">All help topics</a></p>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Gremlin Technologies LLC. mailgoose is made by Gremlin Technologies. <a href="/price-comparison/">How we compare</a>.</p>
+      <ul aria-label="Policies">
+        <li><a href="/terms/">Terms of service</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/anti-spam/">Anti-spam policy</a></li>
+        <li><a href="/dpa/">Data processing agreement</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/docs/search.js" defer></script>
+</body>
+</html>

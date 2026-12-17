@@ -24,6 +24,8 @@ CSS under `site/`, no build step, published to GitHub Pages by
   or light-text logo on the site.
 - **Unlisted pages stay unlisted.** `site/alpha/` carries `noindex, nofollow`
   and nothing links to it.
-- **The knowledge base goes under `site/docs/`**, served at
-  mailgoose.app/docs/. It isn't started; don't add a framework for it without
-  the owner's say.
+- **The help center is `site/docs/`**, served at mailgoose.app/docs/: plain
+  HTML pages, no framework (don't add one without the owner's say). After
+  changing an article, run `python3 scripts/docs-index.py` and commit
+  `site/docs/search-index.json`; `--check` must pass. Describe only what the
+  app does today, and name CLI commands only in the CLI section. See README.md.

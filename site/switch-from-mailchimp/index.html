@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to move from Mailchimp: export and import, step by step: mailgoose</title>
+  <meta name="description" content="How to export your contacts, templates and campaigns from Mailchimp, and what mailgoose brings over from the file: statuses, tags, groups, fields and emails.">
+  <meta property="og:title" content="How to move from Mailchimp">
+  <meta property="og:description" content="How to export your contacts, templates and campaigns from Mailchimp, and what mailgoose brings over from the file: statuses, tags, groups, fields and emails.">
+  <meta property="og:image" content="https://mailgoose.app/assets/social.jpg">
+  <meta property="og:url" content="https://mailgoose.app/switch-from-mailchimp/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mailgoose.app/switch-from-mailchimp/">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/brand/wordmark.png" width="133" height="32" alt="mailgoose"></a>
+      <nav aria-label="Main">
+        <a href="/#features" class="hide-sm">Features</a>
+        <a href="/#agents">For AI agents</a>
+        <a href="/pricing/">Pricing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-short">
+      <div class="wrap">
+        <h1>How to move from Mailchimp</h1>
+        <p class="lede">Download your data from Mailchimp, upload the file to mailgoose, look over what it will bring in, and confirm. Your subscribers keep their status, so nobody is asked to sign up again and nobody who left is put back on your list.</p>
+      </div>
+    </section>
+
+    <section class="band" id="export" aria-labelledby="export-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="export-title">1. Export your data from Mailchimp</h2>
+          <p class="section-lede">Mailchimp has two exports. Pick the one that holds what you want to bring. You need to be an Owner or Admin of the Mailchimp account.</p>
+        </div>
+        <ul class="grid grid-2 steps">
+          <li class="card">
+            <h3>Just your contacts</h3>
+            <ol>
+              <li>In Mailchimp, click <strong>Audience</strong>, and pick the audience if you have more than one.</li>
+              <li>Click <strong>Export audience</strong>, then <strong>Export CSV</strong>.</li>
+              <li>Mailchimp emails you when it's ready. Download the ZIP; it has one CSV for each status, such as subscribed and unsubscribed.</li>
+            </ol>
+            <p>Mailchimp keeps audience exports for 30 days.</p>
+          </li>
+          <li class="card">
+            <h3>Contacts, templates and campaigns</h3>
+            <ol>
+              <li>Click your profile icon, then <strong>Account</strong>.</li>
+              <li>Under <strong>Settings</strong>, choose <strong>Manage my data</strong>.</li>
+              <li>Tick audiences, emails and templates, pick the time frame, and click <strong>Export Data</strong>.</li>
+              <li>Mailchimp emails you when the ZIP is ready to download. A big account can take up to 24 hours, and you can run one export a day.</li>
+            </ol>
+            <p>Leave reports and your image gallery unticked; mailgoose doesn't use them.</p>
+          </li>
+        </ul>
+        <p class="compare-note">These steps follow Mailchimp's own help pages as they read on December 17, 2026: <a href="https://mailchimp.com/help/view-export-contacts/">exporting your contacts</a> and <a href="https://mailchimp.com/help/export-back-up-data/">exporting account data</a>.</p>
+      </div>
+    </section>
+
+    <section class="band alt" id="import" aria-labelledby="import-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="import-title">2. Upload it to mailgoose</h2>
+          <p class="section-lede">On the Contacts page, choose to import from Mailchimp and upload the ZIP, or a single audience CSV, as Mailchimp gave it to you. You don't need to unzip or tidy anything.</p>
+        </div>
+        <ul class="grid">
+          <li class="card"><h3>Nothing happens until you confirm</h3><p>First you see a preview: how many people come in at each status, the tags and fields they bring, the emails it will make, and anything that needs your attention.</p></li>
+          <li class="card"><h3>You confirm you have permission</h3><p>As with any import, you tick that everyone in the file agreed to hear from you. Your Mailchimp opt-in dates come over as each contact's record.</p></li>
+          <li class="card"><h3>Your agent can run it</h3><p>The mailgoose command line does the same import, so the AI agent you use can upload the file and show you the preview before you confirm.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="what" aria-labelledby="what-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="what-title">What comes over</h2>
+          <p class="section-lede">Everything goes into one list. If you had several audiences, each person is tagged with the audience they came from.</p>
+        </div>
+        <div class="table-wrap wide">
+          <table class="packs text">
+            <thead>
+              <tr><th scope="col">In Mailchimp</th><th scope="col">In mailgoose</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Subscribed contacts</th><td>Subscribed, with no email asking them to confirm again</td></tr>
+              <tr><th scope="row">Pending contacts</th><td>Unconfirmed, and not emailed</td></tr>
+              <tr><th scope="row">Unsubscribed contacts</th><td>Unsubscribed, so they're never mailed</td></tr>
+              <tr><th scope="row">Cleaned contacts</th><td>Bounced, so they're never mailed</td></tr>
+              <tr><th scope="row">Archived and non-subscribed contacts</th><td>Left out</td></tr>
+              <tr><th scope="row">Tags</th><td>Tags</td></tr>
+              <tr><th scope="row">Groups</th><td>Tags, named after the group and its category</td></tr>
+              <tr><th scope="row">Audience fields</th><td>First and last name, plus up to 20 fields of your own</td></tr>
+              <tr><th scope="row">Templates and campaigns</th><td>HTML emails you can edit and send: up to 100 templates, and your 10 newest campaigns (or up to 100). Images Mailchimp hosts are copied over.</td></tr>
+              <tr><th scope="row">Merge tags like *|FNAME|*</th><td>mailgoose's own, like {{first_name}}. Conditional blocks are marked for you to fix by hand.</td></tr>
+              <tr><th scope="row">Signup forms</th><td>A draft mailgoose signup form for each audience, with double opt-in on</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Not brought over: campaign reports and open and click history, Mailchimp automations, landing pages, store data and SMS.</p>
+      </div>
+    </section>
+
+    <section class="band alt" id="after" aria-labelledby="after-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="after-title">3. Before your first send</h2>
+          <p class="section-lede">After the import, mailgoose lists what's left to do.</p>
+        </div>
+        <ul class="grid grid-2">
+          <li class="card"><h3>Swap your signup form</h3><p>Mailchimp's form on your site still sends people to Mailchimp. Save the draft form mailgoose made and paste its embed code in place of the old one.</p></li>
+          <li class="card"><h3>Look over each email</h3><p>Fix anything the import marked, such as a conditional block or a Mailchimp tag we couldn't match to a field.</p></li>
+          <li class="card"><h3>Set where your mail comes from</h3><p>Add your own sending domain so your campaigns come from your address.</p></li>
+          <li class="card"><h3>Send yourself a test</h3><p>Nothing goes to your list until you've seen a test and said go.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="know" aria-labelledby="know-title">
+      <div class="wrap">
+        <h2 id="know-title">Good to know</h2>
+        <dl class="faq">
+          <dt>How big a list can I bring?</dt>
+          <dd>Up to 250,000 contacts in one import, from a file of up to 25 MB. If your account export is bigger than that, export your audiences one at a time. If your list is bigger, ask us about raising the limit.</dd>
+          <dt>Do I need the paid plan?</dt>
+          <dd>Not for up to 1,000 contacts; the free plan holds them. A larger list needs the paid plan, $5 a month for the first 2,500 contacts. The preview tells you which you need before you confirm. Unsubscribed and bounced contacts don't count. See <a href="/pricing/">pricing</a>.</dd>
+          <dt>Why might my import wait for a check?</dt>
+          <dd>Everyone on mailgoose shares its good name with inbox providers, so we look over large first imports, and lists that look bought or scraped, before they can be mailed.</dd>
+          <dt>Can I connect my Mailchimp account instead of downloading a file?</dt>
+          <dd>Not yet. We're adding a way to connect your Mailchimp account directly, so you can skip the download.</dd>
+          <dt>Can I use it today?</dt>
+          <dd>mailgoose is invite-only for now, and importing from Mailchimp is new, so we're testing it with invited users first. We're letting people in a few at a time.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band alt" id="more" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="more-title">Still deciding?</h2>
+        </div>
+        <ul class="grid">
+          <li class="card"><h3><a href="/mailchimp-alternative/">A simpler Mailchimp alternative</a></h3><p>Why people leaving Mailchimp pick mailgoose, and when they shouldn't.</p></li>
+          <li class="card"><h3><a href="/mailchimp-free-plan/">Outgrown Mailchimp's free plan?</a></h3><p>Its limits, what counts toward them, and your options.</p></li>
+          <li class="card"><h3><a href="/price-comparison/">How mailgoose compares</a></h3><p>Prices from 1,000 to 100,000 contacts, with sources.</p></li>
+        </ul>
+        <p class="compare-note">Mailchimp is a trademark of its owner. mailgoose isn't affiliated with Mailchimp.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Gremlin Technologies LLC. mailgoose is made by Gremlin Technologies. <a href="/price-comparison/">How we compare</a>. <a href="/switch-from-mailchimp/">Moving from Mailchimp</a>.</p>
+      <ul aria-label="Policies">
+        <li><a href="/terms/">Terms of service</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/anti-spam/">Anti-spam policy</a></li>
+        <li><a href="/dpa/">Data processing agreement</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
